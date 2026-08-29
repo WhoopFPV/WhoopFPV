@@ -2,7 +2,7 @@
 
 I'm WhoopFPV aka Leo from germany.
 
-I code stuff in C++ and Python.
+I code stuff in C# and NodeJS.
 
 
 **Fun facts**:
